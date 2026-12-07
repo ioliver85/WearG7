@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/j-kaltes/Juggluco",
+  "revision": "d8233ce3fe18ae57031a670c0c23677426733830",
+  "source": "Common/src/main/cpp/dexcom/ecJPake.cpp",
+  "sourceSha256": "5cda2598dc250daa54dfb3739fd63e9241a779901d3ce85e543867e4123203c5",
+  "approval": "specs/009-certificate-pairing/exception.md",
+  "bytes": 32
+}

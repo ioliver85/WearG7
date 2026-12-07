@@ -1,0 +1,256 @@
+{
+  "synthetic": true,
+  "completed": true,
+  "generatedAtUtc": "2026-11-01T20:19:44.3835329Z",
+  "target": "dedicated-emulator",
+  "freshNamespacePerRun": true,
+  "fullMatrix": true,
+  "selectedCases": [],
+  "apkSha256": "ef04afb4fb5a3986b9d610adc56bc5a391dae26f952de34bb1ce9682f463ac66",
+  "sdk": "37",
+  "androidRelease": "17",
+  "abi": "x86_64",
+  "checks": [
+    {
+      "case": "positive",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "positive",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "cancel",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "cancel",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "local",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "local",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "global",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "global",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "corrupt_new",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "corrupt_new",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "corrupt_control",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "corrupt_control",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "return_lost",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "return_lost",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "empty",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "empty",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "legacy",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "legacy",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "cancel_before",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "cancel_before",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "disk_failure",
+      "check": "pending-blocks-admission",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "disk_failure",
+      "check": "actual-android-commit-false",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "disk_failure",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "disk_failure",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "wait_local",
+      "check": "WAIT_MS",
+      "passed": true,
+      "value": 5009
+    },
+    {
+      "case": "wait_local",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "wait_local",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "cancel_wait",
+      "check": "cancel-within-2s",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "cancel_wait",
+      "check": "CANCEL_MS",
+      "passed": true,
+      "value": 5
+    },
+    {
+      "case": "cancel_wait",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "cancel_wait",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "before_commit",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "before_commit",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "after_commit",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "after_commit",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "during_write",
+      "check": "PARTIAL_BYTES_OBSERVED",
+      "passed": true,
+      "value": 196704
+    },
+    {
+      "case": "during_write",
+      "check": "kernel-process-stopped",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "during_write",
+      "check": "partial-file-while-stopped",
+      "passed": true,
+      "value": 295008
+    },
+    {
+      "case": "during_write",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "during_write",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    }
+  ],
+  "elapsedMs": 160313
+}

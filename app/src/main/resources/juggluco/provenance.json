@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/j-kaltes/Juggluco",
+  "revision": "d8233ce3fe18ae57031a670c0c23677426733830",
+  "source": "Common/src/dex/java/tk/glucodata/DexGattCallback.java",
+  "sourceSha256": "7529d83977197c6d3e0c2958be544f4d64be4eee13b6ca77e974d19ccc3668ad",
+  "files": {
+    "client-0.der": {
+      "bytes": 494,
+      "sha256": "07238ce3a79a98a7dd4ff87d5c0af829db71a15839b8b2ebe495ccd45f1a4870"
+    },
+    "client-1.der": {
+      "bytes": 465,
+      "sha256": "1251a00beaa46f60d26168aa35b6427598f695ad914ee45562abfda0f945c3ac"
+    },
+    "LICENSE.txt": {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    }
+  }
+}

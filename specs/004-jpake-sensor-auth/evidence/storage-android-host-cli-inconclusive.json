@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "target": "dedicated-emulator",
+  "fullMatrix": false,
+  "selectedCases": [
+    "during_write"
+  ],
+  "apkSha256": "0d4a0b5a012a72dfb2259cb207b987dd93e6f877866068015e1998363cc2de19",
+  "sdk": "37",
+  "androidRelease": "17",
+  "abi": "x86_64",
+  "checks": [],
+  "elapsedMs": 11634
+}

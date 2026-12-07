@@ -1,0 +1,12 @@
+Public certificate data copied from Juggluco by Jaap Korthals Altes.
+Source: https://github.com/j-kaltes/Juggluco
+Revision: d8233ce3fe18ae57031a670c0c23677426733830
+File: Common/src/dex/java/tk/glucodata/DexGattCallback.java
+Copyright (C) 2021 Jaap Korthals Altes
+License: GNU General Public License, version 3 or (at your option) any later version.
+See LICENSE.txt and provenance.json in this directory.
+
+These resources include the upstream shared signing scalar under an explicit
+owner-approved exception documented in specs/009-certificate-pairing/exception.md.
+It is extractable from the APK and must not be treated as a protected user secret.
+Their presence does not prove sensor acceptance or interoperability.

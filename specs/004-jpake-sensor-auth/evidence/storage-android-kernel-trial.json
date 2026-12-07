@@ -1,0 +1,46 @@
+{
+  "synthetic": true,
+  "target": "dedicated-emulator",
+  "fullMatrix": false,
+  "selectedCases": [
+    "during_write"
+  ],
+  "apkSha256": "0169c96ca9ad955b5b264c05f89515a8f877434e0054e4eaf8c773d53a81acbc",
+  "sdk": "37",
+  "androidRelease": "17",
+  "abi": "x86_64",
+  "checks": [
+    {
+      "case": "during_write",
+      "check": "PARTIAL_BYTES_OBSERVED",
+      "passed": true,
+      "value": 96
+    },
+    {
+      "case": "during_write",
+      "check": "kernel-process-stopped",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "during_write",
+      "check": "partial-file-while-stopped",
+      "passed": true,
+      "value": 96
+    },
+    {
+      "case": "during_write",
+      "check": "frontier-observed",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "during_write",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    }
+  ],
+  "completed": true,
+  "elapsedMs": 58008
+}

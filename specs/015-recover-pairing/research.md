@@ -1,0 +1,8 @@
+# Referencia de recuperación y decisiones
+
+Revisión fijada consultada: d8233ce3fe18ae57031a670c0c23677426733830. Fuentes descargadas a out/auth-reference, excluidas por Git, sin copiar código a producción.
+
+- [DexGattCallback.java](https://github.com/j-kaltes/Juggluco/blob/d8233ce3fe18ae57031a670c0c23677426733830/Common/src/dex/java/tk/glucodata/DexGattCallback.java): onDescriptorWrite usa requestAuth si hay vínculo y clave autenticada previa. authenticate comprueba AES antes de contestar; ante clave o aceptación fallida llama resetCerts, que reinicia claves locales y desconecta. Se adopta selección de ruta y recuperación tras cierre, con límites explícitos de WearG7.
+- [java.cpp](https://github.com/j-kaltes/Juggluco/blob/d8233ce3fe18ae57031a670c0c23677426733830/Common/src/main/cpp/dexcom/java.cpp): dexResetKeys libera certificados de contexto y marca la clave local como no disponible. No es una orden para borrar estado remoto del sensor. WearG7 invalida su copia reutilizable en proceso, conserva el diario cifrado y publica clave nueva únicamente tras validación/confirmación existentes.
+- Diferencia deliberada: algunas ramas de Juggluco retiran el vínculo. WearG7 no lo hace automáticamente ni usa reflexión de removeBond; no se ha demostrado necesario para este fallo del propietario, que ya olvidaba vínculos manualmente. La recuperación aquí implementada no pretende borrar o reconstruir estado remoto que no se conoce.
+- No se adoptan reintentos indefinidos ni búsquedas de otro endpoint. Sin datos de app o vínculo se hace intercambio completo; si código/clave/estado remoto siguen discrepando se detiene al agotar presupuesto. Ningún resultado sintético acredita interoperabilidad física.

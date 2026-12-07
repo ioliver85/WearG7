@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">G7 Direct</string>
+    <string name="missed_reading_channel">Lecturas perdidas</string>
+    <string name="missed_reading_title">Lectura del sensor perdida</string>
+    <string name="missed_reading_message">El reloj no recibió una lectura nueva en la ventana prevista.</string>
+    <string name="enable_reading_alerts">Activar avisos</string>
+    <string name="nightscout_sending">Nightscout · Enviando</string>
+    <string name="nightscout_sent">Nightscout · Enviado</string>
+    <string name="nightscout_unconfirmed">Nightscout · Sin confirmar</string>
+    <string name="nightscout_not_sent">Nightscout · Sin envío</string>
+    <string name="forget_sensor">Desemparejar sensor</string>
+    <string name="forget_sensor_confirm">¿Desemparejar el sensor? Se detendrán las lecturas y tendrás que introducir el código para volver a conectarlo.</string>
+    <string name="forget_sensor_working">Desemparejando sensor…</string>
+    <string name="forget_sensor_failed">No se pudo completar el desemparejamiento.</string>
+    <string name="forget_sensor_retry">Reintentar</string>
+    <string name="forget_sensor_done">Sensor eliminado de G7 Direct</string>
+    <string name="forget_sensor_bluetooth_hint">Si el sensor sigue en la lista de Bluetooth del reloj, abre los ajustes y olvídalo allí.</string>
+    <string name="forget_sensor_bluetooth_settings">Ajustes Bluetooth</string>
+</resources>

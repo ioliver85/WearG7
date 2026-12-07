@@ -1,0 +1,4 @@
+<resources>
+    <string name="followup_channel">Seguimiento del sensor</string>
+    <string name="followup_active">Seguimiento activo</string>
+</resources>

@@ -1,0 +1,75 @@
+{
+  "synthetic": true,
+  "completed": false,
+  "generatedAtUtc": "2026-11-01T20:16:29.3360560Z",
+  "target": "dedicated-emulator",
+  "fullMatrix": true,
+  "selectedCases": [],
+  "apkSha256": "0169c96ca9ad955b5b264c05f89515a8f877434e0054e4eaf8c773d53a81acbc",
+  "sdk": "37",
+  "androidRelease": "17",
+  "abi": "x86_64",
+  "checks": [
+    {
+      "case": "positive",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "positive",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "cancel",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "cancel",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "local",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "local",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "global",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "global",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "corrupt_new",
+      "check": "real-encrypted-case",
+      "passed": true,
+      "value": null
+    },
+    {
+      "case": "corrupt_new",
+      "check": "new-process-recovery",
+      "passed": true,
+      "value": null
+    }
+  ],
+  "elapsedMs": 56098
+}

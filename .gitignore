@@ -1,0 +1,35 @@
+# Gradle, Kotlin and Android build outputs
+.gradle/
+.kotlin/
+**/build/
+.cxx/
+.externalNativeBuild/
+
+# Local SDK and editor settings
+local.properties
+.idea/
+.vscode/
+*.iml
+
+# Local credentials, signing material and logs
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+*.log
+
+# Local agent state; keep shared skills versioned
+.codex/
+.agents/*
+!.agents/skills/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+out/
+*.class
+*.tmp
+*.swp
