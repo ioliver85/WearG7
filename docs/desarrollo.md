@@ -1,6 +1,46 @@
-# Compilar y publicar G7 Direct
+# Build and release G7 Direct
 
-Esta guía está dirigida a quien mantiene el repositorio. Para instalar una APK ya publicada en un reloj, usa la [guía de instalación](instalacion.md).
+[Español](#español)
+
+This guide is for repository maintainers. To install a published APK on a watch, follow the [installation guide](instalacion.md).
+
+## Build a debug APK
+
+1. Open the project root in Android Studio. Install the **Android SDK 37.0 platform** under **Tools → SDK Manager** and configure the Gradle JDK (version 17 or later). The SDK level is used to compile the app. The watch can run an earlier version of Android. [Gradle Java requirements](https://developer.android.com/build/jdks) · [Android Gradle Plugin 9.1](https://developer.android.com/build/releases/agp-9-1-0-release-notes)
+2. Run the tests and build from the project root. The first build may need internet access to download Gradle and the dependencies.
+
+   **Windows PowerShell**
+
+   ```powershell
+   .\gradlew.bat :app:testDebugUnitTest :app:assembleDebug
+   ```
+
+   **macOS or Linux**
+
+   ```bash
+   bash ./gradlew :app:testDebugUnitTest :app:assembleDebug
+   ```
+
+3. The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. The debug build includes diagnostic screens. Use this APK for your own checks and prepare a **release** build for distribution.
+
+## Before making the repository public
+
+- [ ] **License and attribution.** Keep the GPL-3.0-or-later license for project code and the notices for third-party components. Link each release to the source code and build instructions for that APK. [WearG7 license](../LICENSE) · [Juggluco notice](../app/src/main/resources/juggluco/NOTICE.txt)
+- [ ] **Source and commit history privacy.** Review the commits you intend to publish, especially specifications, diagnostics, and test addresses. The address previously used in debug builds was removed from the current code and remains in older local history. Exclude personal data, credentials, local settings, and signing keys from anything you share.
+- [ ] **Sensor authentication.** The current local build includes a shared private key for sensor authentication. Replace that dependency with an authentication mechanism authorized for distribution, and keep that credential out of the history you intend to publish. Android app signing is separate from sensor authentication.
+- [ ] **Signed installer.** In Android Studio, choose **Build → Generate Signed Bundle / APK → APK**, select the `app` module, and choose the **release** build variant. Store the keystore outside Git and keep a protected backup. Updates to the same package must use the same release signing key and increment `versionCode`. [Sign an APK in Android Studio](https://developer.android.com/studio/publish/app-signing)
+- [ ] **On-device testing.** Install the signed APK on a test watch. Check setup and the first reading, several updates with the screen off, notifications, pause and resume, switching sensors, and updating from the previous build if one exists. If Nightscout is part of the release, check uploads against a test server. Record the watch and versions tested and which checks remain open.
+- [ ] **First GitHub release.** Draft a GitHub **Release** for the corresponding commit and attach the signed APK. Include the version, tested hardware, known limitations, and a link to the installation guide. Before publishing, verify that the attachment downloads and matches the APK you tested. [How to create a GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
+
+Gradle tests verify automated behavior. Watch and sensor compatibility must be checked on the actual hardware. [Validation of recent changes (Spanish)](../specs/034-desemparejar-sensor/validation.md)
+
+---
+
+# Español
+
+**Compilar y publicar G7 Direct**
+
+Esta guía está dirigida a quien mantiene el repositorio. Para instalar una APK ya publicada en un reloj, usa la [guía de instalación](instalacion.md#español).
 
 ## Compilar una APK de prueba
 
